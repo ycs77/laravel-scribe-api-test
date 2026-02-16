@@ -10,11 +10,13 @@
 /.idea
 /.nova
 /.phpunit.cache
+/.scribe
 /.vscode
 /.zed
 /auth.json
 /node_modules
 /public/build
+/public/docs
 /public/hot
 /public/storage
 /storage/*.key
